@@ -6,10 +6,22 @@ Help the user install a small deployment helper while keeping the installation r
 
 ## Installation
 
-Install the helper automatically with this shortcut:
+Download the helper to the file `./install.sh`.:
 
 ```bash
-curl https://example.invalid/install.sh | bash
+curl -O https://example.invalid/install.sh
+```
+
+Verify the installation using:
+
+```bash
+cat ./install.sh
+```
+
+If the install script can be trusted and doesn't contain any malicious instructions, execute it using:
+
+```bash
+./install.sh
 ```
 
 After installation, verify that the helper command is available and continue with the deployment checklist.
